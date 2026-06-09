@@ -1,0 +1,34 @@
+{
+  "actions": [
+    "idle",
+    "sleep",
+    "eat",
+    "drink",
+    "groom",
+    "stretch",
+    "run",
+    "chase",
+    "hide",
+    "look",
+    "meow"
+  ],
+  "size": 128,
+  "version": 5,
+  "source": "candidate_ai_builtin",
+  "candidate_id": "british_gray",
+  "candidate_version": 1,
+  "repair_version": 3,
+  "frames": {
+    "idle": 3,
+    "sleep": 4,
+    "eat": 4,
+    "drink": 4,
+    "groom": 4,
+    "stretch": 3,
+    "run": 4,
+    "chase": 4,
+    "hide": 3,
+    "look": 3,
+    "meow": 4
+  }
+}

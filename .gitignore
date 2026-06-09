@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build outputs
+build/
+*.spec
+
+# Keep only the shareable Windows package in dist
+dist/*
+!dist/DeskCat-windows.zip
+!dist/使用说明.txt
+
+# Local debug and preview artifacts
+debug_*.png
+preview_*.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
