@@ -1,5 +1,9 @@
 # DeskCat 桌面小猫
 
+<p align="center">
+  <img src="assets/startup/loading_cat.png" alt="DeskCat logo" width="220">
+</p>
+
 DeskCat 是一个 Windows 桌面小猫程序。它会待在你的桌面上，自己睡觉、吃猫粮、喝水、舔毛、伸懒腰、跑来跑去，也可以追着鼠标玩。
 
 它不需要管理员权限，不监听键盘，不录屏，也不会读取你的桌面文件内容。
